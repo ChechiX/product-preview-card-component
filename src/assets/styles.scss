@@ -10,6 +10,21 @@ $text-preset-3: 1.4rem;
 $text-preset-4: 1.2rem;
 $text-preset-5: 1.3rem;
 
+@font-face {
+  font-family: 'Montserrat Medium';
+  src: url('./fonts/Montserrat/static/Montserrat-Medium.ttf');
+}
+
+@font-face {
+  font-family: 'Fraunces Bold';
+  src: url('./fonts/Fraunces/static/Fraunces_72pt-Bold.ttf');
+}
+
+@font-face {
+  font-family: 'Montserrat Bold';
+  src: url('./fonts/Montserrat/static/Montserrat-Bold.ttf');
+}
+
 html {
   font-size: 62.5%;
 }
@@ -17,6 +32,38 @@ html {
 p,
 h1 {
   margin: 0;
+}
+
+.perfume {
+  font-size: $text-preset-4;
+  letter-spacing: 0.5rem;
+  line-height: 120%;
+  font-family: 'Montserrat Medium';
+}
+
+.perfume__name,
+.price {
+  font-family: 'Fraunces Bold';
+  font-size: $text-preset-1;
+  line-height: 100%;
+}
+
+.perfume__description {
+  font-size: $text-preset-3;
+  line-height: 160%;
+  font-family: 'Montserrat Medium';
+}
+
+.original__price {
+  font-size: $text-preset-5;
+  font-family: 'Montserrat Medium';
+  line-height: 120%;
+}
+
+.add__cart__button {
+  font-size: $text-preset-2;
+  font-family: 'Montserrat Bold';
+  line-height: 110%;
 }
 
 body {
@@ -43,12 +90,41 @@ img {
   margin: 3.2rem;
 }
 
-.content p {
+.perfume__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.content .perfume {
   text-transform: uppercase;
-  font-size: $text-preset-4;
-  letter-spacing: 0.5rem;
-  line-height: 120%;
+}
+
+.perfume__color {
   color: $grey;
+}
+
+.price__info {
+  display: flex;
+  gap: 1.6rem;
+  color: $green-500;
+  align-items: center;
+}
+
+.add__cart__button {
+  background-color: $green-500;
+  color: $white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1.6rem 3.2rem;
+  border-radius: 0.8rem;
+}
+
+.icon__cart {
+  width: 1.8rem;
+  height: 1.8rem;
 }
 
 .attribution {
